@@ -1,0 +1,1 @@
+# beceri-temelli-fen-bilimleri-32
